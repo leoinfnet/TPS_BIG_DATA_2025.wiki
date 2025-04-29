@@ -1,6 +1,6 @@
-![](https://drive.google.com/file/d/122k6NfJKOCWuYIQ-GLjek77FRzRu519Q/view?usp=sharing)# 🛸 Avaliação Big Data — Análise de Grafos com GraphFrames
+# 🛸 Avaliação Big Data — Análise de Grafos com GraphFrames
 
-![Capa do Projeto](https://drive.google.com/file/d/122k6NfJKOCWuYIQ-GLjek77FRzRu519Q/view?usp=sharing)
+![Capa do Projeto](https://github.com/leoinfnet/TPS_BIG_DATA_2025/blob/7255b913cf2c7724dbba1cce54e80dbb58e72766/apache_spark/tp1/u3828981747_Rick_Sanchez_and_Morty_depicted_in_a_manga_style__b2ecf412-93c2-4fb1-b403-26168c066648_3.png)
 
 ---
 
