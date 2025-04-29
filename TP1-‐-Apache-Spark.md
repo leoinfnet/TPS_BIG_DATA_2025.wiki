@@ -1,6 +1,6 @@
-# 🛸 Avaliação Big Data — Análise de Grafos com GraphFrames
+![](https://drive.google.com/file/d/122k6NfJKOCWuYIQ-GLjek77FRzRu519Q/view?usp=sharing)# 🛸 Avaliação Big Data — Análise de Grafos com GraphFrames
 
-![Capa do Projeto](caminho/para/sua/imagem.png)
+![Capa do Projeto](https://drive.google.com/file/d/122k6NfJKOCWuYIQ-GLjek77FRzRu519Q/view?usp=sharing)
 
 ---
 
