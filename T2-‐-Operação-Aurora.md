@@ -1,6 +1,6 @@
 # 🛰️  Operação Aurora: A Sombra sobre Skopje
 
-![Capa](https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Skopje_Panorama_2.jpg/1280px-Skopje_Panorama_2.jpg)
+![Capa](https://github.com/leoinfnet/TPS_BIG_DATA_2025/blob/main/apache_spark/tp2/city.png)
 
 > *"Estamos lidando com um possível experimento de manipulação ambiental em larga escala. Sua missão é investigar os dados e descobrir a verdade por trás da Operação Aurora."*
 
@@ -18,25 +18,14 @@ Antes de começar a avaliação, siga os passos abaixo para subir o ambiente de 
 
 ### ✅ Como subir os serviços com os dados:
 
-1. Faça o download da pasta com os seguintes arquivos:
-
-    ```
-    docker-compose.yml
-    Dockerfile.postgres
-    Dockerfile.mongo
-    sensores_pg.csv
-    eventos_pg.csv
-    logs.csv
-    coordenadas.csv
-    meteo_mongo.json
-    init_postgres.sql
-    init.js
-    ```
+   - [📄 docker-compose.yml](https://github.com/leoinfnet/TPS_BIG_DATA_2025/blob/main/apache_spark/tp2/docker-compose.yml)
+   - [🗂️ logs.csv](https://github.com/leoinfnet/TPS_BIG_DATA_2025/blob/main/apache_spark/tp2/logs.csv)
+   - [🗺️ coordenadas.csv](https://github.com/leoinfnet/TPS_BIG_DATA_2025/blob/main/apache_spark/tp2/coordenadas.csv)
 
 2. No terminal, navegue até a pasta e execute:
 
     ```bash
-    docker compose up --build
+    docker-compose up 
     ```
 
 3. Aguarde a inicialização completa. Você terá acesso a:
