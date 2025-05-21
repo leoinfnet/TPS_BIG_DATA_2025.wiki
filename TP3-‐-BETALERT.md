@@ -105,6 +105,9 @@ Boa sorte, detetive.
 ---
 
 ## 📡 Parte 3 – Streaming em Tempo Real (Kafka + Spark Structured Streaming)
+> ⚠️ **Alerta:** Você só precisa inicializar o streaming para realizar a Parte 3.
+
+
 
 9. Consuma o tópico Kafka `stream_apostas` e transforme os dados conforme o schema.  
 10. Enriqueça o stream com os dados de apostadores do S3.  
@@ -126,7 +129,7 @@ Boa sorte.
 ## 📦 Como Executar o Ambiente (Docker Compose)
 
 1. Certifique-se de ter o **Docker** e o **Docker Compose v2+** instalados.
-2. Clone o repositório ou baixe os arquivos necessários (inclusive `docker-compose.yml`, `init.sql`, e os dados `.csv`).
+2. Baixe a pasta compose [https://github.com/leoinfnet/TPS_BIG_DATA_2025/tree/main/apache_spark/tp3]
 3. No terminal, dentro da pasta do projeto, execute:
 
    ```bash
