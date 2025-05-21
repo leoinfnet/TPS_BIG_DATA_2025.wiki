@@ -1,5 +1,5 @@
 # 🎯 Prova Prática – Apache Spark e Detecção de Fraudes em Apostas
-
+![Sala de Operações](https://github.com/leoinfnet/TPS_BIG_DATA_2025/blob/main/apache_spark/tp3/img1.png?raw=true)
 Bem-vindo(a) à sua missão investigativa.
 
 Nos bastidores de grandes partidas esportivas, existe um universo oculto de movimentações suspeitas que nem sempre aparecem nos holofotes. Seu papel é analisar transações e apostas em tempo real para detectar padrões irregulares, perfis de apostadores fora do comum e atividades automatizadas.
@@ -21,6 +21,7 @@ Durante as análises, observe com atenção os apostadores **U27** e **U7**. Há
 > "*...e um ponta-esquerda passou a correr mais fora do campo do que dentro dele.*"
 
 Boa sorte, detetive.
+![Jogadores Misteriosos](https://github.com/leoinfnet/TPS_BIG_DATA_2025/blob/main/apache_spark/tp3/img2.png?raw=true)
 
 ---
 
@@ -79,7 +80,7 @@ Você terá à disposição:
 
 Durante as análises, observe com atenção os apostadores **U27** e **U7**. Há rumores de que um deles repete padrões que lembram certas partidas da Premier League... outros dizem que um atacante veloz, conhecido por mudar de direção em alta frequência, também tem movimentações financeiras curiosas.
 
-> "*Tudo começou quando um meia carioca decidiu 'tocar de lado' com frequência...*"  
+> "*Tudo começou quando muitas pessoas de uma ilha fizeram apostas suspeitas*"  
 > "*...e um ponta-esquerda passou a correr mais fora do campo do que dentro dele.*"
 
 Boa sorte, detetive.
