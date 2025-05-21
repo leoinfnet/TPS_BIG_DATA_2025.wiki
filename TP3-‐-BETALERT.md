@@ -53,7 +53,7 @@ Boa sorte, detetive.
     - Contagem de apostas suspeitas por país  
     - Volume total de apostas  
     - Contagem de apostas suspeitas por apostador  
-13. Após 5 minutos, exiba o consolidado de todos os dados acumulados.  
+13. Após += 15 minutos, exiba o consolidado de todos os dados acumulados.  
 
 ---
 
