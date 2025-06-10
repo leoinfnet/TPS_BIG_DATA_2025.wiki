@@ -7,7 +7,7 @@ Avaliar sua capacidade de aplicar técnicas robustas de *feature engineering*, m
 
 ## 🧩 Parte 1 — Regressão: Previsão de Renda
 
-### 🗂️ Dataset: `clientes.csv`
+### 🗂️ Dataset: `clientes.csv` [Download](https://raw.githubusercontent.com/leoinfnet/TPS_BIG_DATA_2025/refs/heads/main/apache_spark/at/clientes.csv)
 
 **Atributos disponíveis:**
 - `idade` (int)
