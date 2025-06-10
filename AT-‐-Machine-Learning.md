@@ -1,9 +1,7 @@
 # 📊 Prova Prática — Apache Spark ML com Feature Engineering
 
 ## 🎯 Objetivo
-Avaliar sua capacidade de aplicar técnicas de *feature engineering*, modelagem preditiva e análise de agrupamento usando Apache Spark ML.
-
-Você irá trabalhar com um conjunto de dados contendo informações de clientes e realizar duas tarefas distintas: **modelagem de regressão** e **segmentação por agrupamento (KMeans)**.
+Avaliar sua capacidade de aplicar técnicas robustas de *feature engineering*, modelagem preditiva, tuning e avaliação com Apache Spark ML.
 
 ---
 
@@ -11,7 +9,7 @@ Você irá trabalhar com um conjunto de dados contendo informações de clientes
 
 ### 🗂️ Dataset: `clientes.csv`
 
-**Campos disponíveis:**
+**Atributos disponíveis:**
 - `idade` (int)
 - `escolaridade` (string)
 - `estado_civil` (string)
@@ -20,81 +18,87 @@ Você irá trabalhar com um conjunto de dados contendo informações de clientes
 - `genero` (string)
 - `renda` (float)
 
-### 📌 Tarefa
-Você é cientista de dados de uma empresa de crédito. Seu objetivo é prever a **renda dos clientes** com base nos dados demográficos e de comportamento.
+---
 
-1. Faça a leitura do arquivo CSV com Spark.
-2. Faça uma análise exploratória inicial:
-   - Investigue a estrutura e os tipos dos dados.
-   - Verifique se há valores ausentes ou inconsistentes.
-   - Calcule estatísticas descritivas das colunas numéricas.
-   - Analise a distribuição de variáveis categóricas.
-   - Verifique correlações entre atributos numéricos, como idade, gastos e renda.
-   - Elabore pelo menos 3 observações ou hipóteses sobre os dados com base na análise.
+### 📌 Tarefas
 
-3. Aplique as seguintes transformações:
-   - Converta as variáveis categóricas em formato numérico.
-   - Monte um vetor de atributos para alimentar o modelo.
-   - Escalone os atributos numéricos, se necessário.
+#### 🔍 1. Análise Exploratório-Estatística
+- Investigue tipos, valores nulos e estatísticas descritivas.
+- Avalie distribuições e correlações entre atributos.
+- Elabore pelo menos 3 observações significativas com base nos dados.
 
-4. Separe os dados em treino e teste (por exemplo, 80/20).
+#### 🧠 2. Engenharia de Atributos Avançada
+Crie novas variáveis que possam melhorar a previsão, por exemplo:
+- `faixa_etaria` (categorias por idade)
+- `cidade_grande` (binário para SP e RJ)
+- `gastos_por_idade` (razão entre gastos e idade)
+- `interações` entre variáveis (ex: escolaridade × cidade)
 
-5. Escolha e aplique **um algoritmo de regressão**:
-   - Linear Regression
-   - Decision Tree Regressor
-   - Gradient-Boosted Trees Regressor
+Justifique brevemente a criação de cada nova variável.
 
-6. Avalie o modelo com métricas adequadas, como erro quadrático médio e coeficiente de determinação.
+#### 🧹 3. Limpeza e Balanceamento dos Dados
+- Elimine ou trate outliers em `renda` e `gastos_mensais`.
+- Considere agrupar classes raras (ex: cidades ou escolaridades com pouca frequência).
+- Garanta um conjunto balanceado para o modelo, evitando viés estatístico.
 
-7. Justifique sua escolha de modelo em uma célula de texto.
+#### ⚙️ 4. Pré-processamento Aprimorado
+- Converta as variáveis categóricas em numéricas.
+- Normalize os atributos numéricos se necessário.
+- Monte um vetor de atributos final com `VectorAssembler`.
 
-8. Salve o pipeline treinado para uso futuro.
+#### 🔄 5. Ajuste de Hiperparâmetros
+- Escolha e treine **um modelo de regressão** entre:
+  - Linear Regression
+  - Decision Tree Regressor
+  - Gradient-Boosted Trees Regressor
+- Realize ajuste de hiperparâmetros com `ParamGridBuilder`.
+- Use validação cruzada (`CrossValidator`) com no mínimo `3 folds`.
+
+#### 📈 6. Avaliação do Modelo
+- Utilize métricas como **RMSE** e **R²** para medir desempenho.
+- Compare diferentes configurações e justifique a melhor.
+
+#### 💾 7. Entrega Final
+- Salve o pipeline final.
+- Inclua uma célula explicando a escolha do modelo, atributos e resultados.
 
 ---
 
-## 🤖 Parte 2 — Agrupamento: Segmentação de Clientes com KMeans
+## 🤖 Parte 2 — Agrupamento com KMeans
 
 ### 🧠 Cenário
-O time de marketing da empresa deseja segmentar os clientes com base em **padrões de comportamento de consumo**, como idade, gastos e escolaridade. O objetivo é identificar grupos homogêneos para campanhas personalizadas, **sem usar o valor da renda**.
+Você precisa identificar perfis distintos de clientes com base em idade, escolaridade e hábitos de consumo — sem considerar a renda.
 
-### 📌 Tarefa
+---
 
-1. Remova a coluna `renda` do conjunto de dados.
-2. Prepare os dados para agrupamento:
-   - Trate valores ausentes ou inválidos.
-   - Converta variáveis categóricas em numéricas.
-   - Monte um vetor de atributos e normalize os dados, se necessário.
+### 📌 Tarefas
 
-3. Aplique o algoritmo de agrupamento `KMeans`:
-   - Escolha o número de clusters de forma justificada (por exemplo, 3 a 5).
-   - Utilize uma métrica de avaliação de agrupamento para apoiar sua decisão.
-
-4. Adicione uma coluna indicando a qual cluster cada cliente pertence.
-
-5. Analise os resultados:
-   - Descreva o perfil típico de pelo menos 3 clusters.
-   - Use estatísticas como média de idade, gastos ou proporção por gênero para caracterizar os grupos.
-
-6. Salve o resultado final com os clusters em um arquivo `.parquet`.
+1. Remova a coluna `renda`.
+2. Reaplique as etapas de pré-processamento e feature engineering.
+3. Treine um modelo com `KMeans`, variando `k` de 3 a 5.
+4. Utilize métricas como **Silhouette Score** para escolher o melhor `k`.
+5. Descreva os perfis de pelo menos 3 clusters usando estatísticas agregadas.
+6. Salve o resultado final (DataFrame com `cluster_id`) em `.parquet`.
 
 ---
 
 ## ✅ Entregáveis
 
-1. Um notebook `.ipynb` com todo o código e explicações em células Markdown.
-2. Um arquivo `.parquet` com os dados dos clientes e a coluna `cluster_id`.
-3. Duas respostas analíticas:
-   - Qual modelo de regressão você escolheu e por quê?
-   - Quantos clusters usou e qual foi sua justificativa para esse número?
+1. Notebook `.ipynb` com células executadas, código e comentários analíticos.
+2. Arquivo `.parquet` com os dados clusterizados.
+3. Células Markdown contendo:
+   - Justificativa da engenharia de atributos
+   - Justificativa da escolha do modelo e dos hiperparâmetros
+   - Interpretação dos clusters
 
 ---
 
-## ⚠️ Observação Importante
-**Envie o notebook com todas as células executadas e resultados visíveis.** Provas entregues com células em branco ou sem evidência de execução serão desconsideradas.
+## ⚠️ Observação
+**Entregue o notebook com todas as células executadas e resultados visíveis. Provas sem evidência de execução serão desconsideradas.**
 
 ---
 
 ## 💡 Dica
-Organize seu notebook em seções claras, com títulos, comentários e análises. Seja objetivo nas respostas analíticas e evite simplesmente descrever comandos — interprete os resultados.
+Seja criativo e crítico na construção de atributos. A análise de dados vai além de aplicar modelos: reflita sobre a lógica por trás dos padrões.
 
 Boa sorte! 🚀
